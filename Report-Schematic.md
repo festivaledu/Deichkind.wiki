@@ -1,0 +1,12 @@
+- `id`: String
+- `dykeId`: String
+- `title`: String
+- `latitude`: Double
+- `longitude`: Double
+- `position`: String
+- `details`: Object
+  - `type`: String ("initial", "followup")
+  - `waterLoss`: String ("isolated", "punctually", "areally", `{CUSTOM}`)
+  - `waterCondition`: String ("clear", "muddy", "sedimented", `{CUSTOM}`)
+  - `leakageType`: String ("stagnant", "flowing", "effervescent", `{CUSTOM}`)
+  - `deformationType`: String ("upheavel", "bagging", "slipped-topsoil", "shift", "slipped-slope", `{CUSTOM}`)
