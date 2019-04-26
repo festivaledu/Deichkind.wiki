@@ -10,3 +10,4 @@
   - `waterCondition`: String ("clear", "muddy", "sedimented", `{CUSTOM}`)
   - `leakageType`: String ("stagnant", "flowing", "effervescent", `{CUSTOM}`)
   - `deformationType`: String ("upheavel", "bagging", "slipped-topsoil", "shift", "slipped-slope", `{CUSTOM}`)
+- `accountId`: String
